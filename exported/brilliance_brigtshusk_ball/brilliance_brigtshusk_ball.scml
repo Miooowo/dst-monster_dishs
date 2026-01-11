@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r7">
+    <folder id="0" name="brilliance_brigtshusk_ball">
+        <file id="0" name="brilliance_brigtshusk_ball/brilliance_brigtshusk_ball-0.png" width="255" height="226" pivot_x="0.516142" pivot_y="0.338628"/>
+    </folder>
+    <entity id="0" name="brilliance_brigtshusk_ball">
+        <animation id="0" name="idle" length="1000" interval="100">
+            <mainline>
+                <key id="0">
+                    <object_ref id="0" timeline="0" key="0" z_index="0"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="brilliance_brigtshusk_ball-0">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="-0.016142" y="-8.838628" pivot_x="0.516142" pivot_y="0.338628" angle="0"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>
